@@ -1,1 +1,3 @@
-"salut toto" 
+<?php
+echo "salut toto";
+echo "hello moto";
